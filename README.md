@@ -121,14 +121,10 @@ docker compose exec app php artisan db:seed
 # ou
 docker compose exec app php artisan db:seed --class=DemoDataSeeder
 ```
+<img width="749" height="410" alt="Image" src="https://github.com/user-attachments/assets/70de942f-a054-405b-8153-15099d450d8c" />
 
-### Testes e qualidade
+<img width="681" height="359" alt="Image" src="https://github.com/user-attachments/assets/80ce2262-4683-4343-a573-12e53fc5ee98" />
 
-- PHPUnit incluído (testes de exemplo do skeleton). Correr, por exemplo: `docker compose exec app php artisan test` ou `./vendor/bin/pint` para formatação PHP.
+<img width="519" height="410" alt="Image" src="https://github.com/user-attachments/assets/b9dc27da-8b28-4091-8222-c98c0901880e" />
 
-### Limitações (por desenho)
-
-- Sem API pública, sem app móvel dedicada, sem SSO.
-- Foco em **desenvolvimento local**; “produção” real exigiria processo (ex. `php-fpm`, Nginx, `npm run build`, segredos e backups).
-
-Se precisar de publicar a imagem ou CI, isso fica fora do âmbito deste repositório.
+<img width="332" height="400" alt="Image" src="https://github.com/user-attachments/assets/7c41e2f1-baff-4ffc-a3c3-252d73833576" />
